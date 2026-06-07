@@ -1,0 +1,16 @@
+{
+  "name": "baltik-construct",
+  "version": "1.0.0",
+  "description": "Baltik Construction Company Website",
+  "main": "script.js",
+  "scripts": {
+    "start": "npx serve .",
+    "deploy": "firebase deploy"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "firebase-tools": "^15.19.1"
+  }
+}
